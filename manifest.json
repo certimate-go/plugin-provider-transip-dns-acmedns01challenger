@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "transip-dns",
+  "access_provider_type": "transip-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "transip-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.transip-dns.name",
+  "description": "ACME DNS-01 via TransIP."
+}

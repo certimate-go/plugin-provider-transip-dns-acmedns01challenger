@@ -1,0 +1,7 @@
+{
+  "plugin.transip-dns.name": "TransIP",
+  "plugin.transip-dns.description": "ACME DNS-01 via TransIP.",
+  "plugin.transip-dns.access.accountName": "Account name",
+  "plugin.transip-dns.access.privateKeyPath": "Private key path",
+  "plugin.transip-dns.config.httpTimeout": "API request timeout in seconds"
+}

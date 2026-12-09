@@ -1,0 +1,7 @@
+{
+  "plugin.transip-dns.name": "TransIP",
+  "plugin.transip-dns.description": "通过 TransIP 完成 ACME DNS-01 验证。",
+  "plugin.transip-dns.access.accountName": "账户 名称",
+  "plugin.transip-dns.access.privateKeyPath": "私有 密钥 路径",
+  "plugin.transip-dns.config.httpTimeout": "HTTP 超时"
+}

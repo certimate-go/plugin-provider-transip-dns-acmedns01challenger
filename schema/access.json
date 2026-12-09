@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "transip-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "accountName",
+        "valueType": "text",
+        "labelKey": "plugin.transip-dns.access.accountName",
+        "required": true
+      },
+      {
+        "name": "privateKeyPath",
+        "valueType": "text",
+        "labelKey": "plugin.transip-dns.access.privateKeyPath",
+        "required": true
+      }
+    ]
+  }
+}
